@@ -2,7 +2,7 @@
 
 A production-style booking app: sign in, browse a catalog of freelancers, then create, edit, and cancel bookings. Built with React 18 and Vite, deployed as a static site.
 
-**Live demo:** `<add your Vercel/Netlify URL>`  ·  ![Screenshot](screenshot.png)
+**Live demo:** `https://hirewell-react.vercel.app`  ·  ![Screenshot](screenshot.png)
 
 ## Feature highlights
 
